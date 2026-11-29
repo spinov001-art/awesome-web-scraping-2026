@@ -341,6 +341,7 @@ Tools to **test** your scraper against detection (for authorized testing only):
 | [BotD](https://github.com/nickvdp/botd) | 2k+ | Open-source bot detection library by Fingerprint. |
 | [Sannysoft Test](https://bot.sannysoft.com/) | Check what automation signals your browser leaks. |
 | [Incolumitas Bot Test](https://bot.incolumitas.com/) | Advanced bot detection test — TLS, JS, canvas fingerprint. |
+| [UnblockingAPI](https://unblockingapi.com) | Scraping API that returns the full real page in HTML or Markdown. 500 free credits and a hosted MCP. |
 
 ## Scraping Infrastructure
 
