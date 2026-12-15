@@ -288,6 +288,9 @@ Ready-to-use scrapers — no code required. Run on [Apify](https://apify.com/sto
 | [Email Extractor](https://apify.com/knotless_cadence/email-extractor-pro) | HTML | Emails, phones, socials |
 | [Tech Stack Detector](https://apify.com/knotless_cadence/website-tech-stack-detector) | Headers+JS | 80+ technologies |
 | [Bluesky Scraper](https://apify.com/knotless_cadence/bluesky-scraper) | AT Protocol | Profiles and posts |
+| [Tracking Health Auditor](https://apify.com/zybric/apify-tracking-health-auditor) | Headless | GTM, GA4, gclid survival, Consent Mode v2 |
+| [Shopify Store Analyzer](https://apify.com/zybric/shopify-store-analyzer) | HTTP/JSON | Theme, apps, catalog count, wholesale signals |
+| [SEC Form D Funding Scraper](https://apify.com/zybric/sec-form-d-funding-scraper) | EDGAR XML | Real-time SEC Form D private-placement filings |
 
 > 🔍 **[All 78 scrapers →](https://apify.com/store?q=knotless_cadence)**
 
