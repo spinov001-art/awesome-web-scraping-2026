@@ -192,6 +192,7 @@
 |---------|-----------|-------------|
 | [Bright Data](https://brightdata.com/) | Trial | 72M+ residential IPs. Enterprise grade. |
 | [Oxylabs](https://oxylabs.io/) | Trial | Residential and datacenter proxies. |
+| [LundProxy](https://www.lundproxy.com/) | Trial | Residential proxies billed by traffic or monthly download speed. |
 | [ScraperAPI](https://www.scraperapi.com/) | 1000 free | API that handles proxies and CAPTCHAs. |
 | [Smartproxy](https://smartproxy.com/) | Trial | 65M+ residential proxies. |
 | [IPRoyal](https://iproyal.com/) | — | Budget residential proxies from $1.75/GB. |
