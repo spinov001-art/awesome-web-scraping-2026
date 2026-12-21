@@ -230,6 +230,7 @@ Tools that use LLMs to extract data — describe what you want, get structured o
 | [Jina Reader](https://github.com/jina-ai/reader) | 8k+ | Convert URLs to LLM-friendly text. Free API: `r.jina.ai/URL`. |
 | [Scrapfly](https://scrapfly.io/) | — | Web scraping API with AI extraction, anti-bot bypass. |
 | [Browserless](https://github.com/browserless/browserless) | 8k+ | Chrome as a service. Great for LLM agent workflows. |
+| [WebDataEval Bench](https://github.com/liwj4518-ops/webdataeval-bench) | New | Open-source benchmark harness and live-audited cost calculator comparing AI web scraping APIs (Firecrawl, Crawl4AI, Apify, etc.). |
 
 > **The trend:** In 2026, more developers use LLMs to extract data instead of writing CSS selectors. These tools bridge the gap.
 
