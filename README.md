@@ -36,6 +36,7 @@
 - [Job Boards & Company Data](#job-boards--company-data)
 - [Government & Public Data](#government--public-data)
 - [Data Parsing & Extraction](#data-parsing--extraction)
+  - [Video & Audio](#video--audio)
 - [Anti-Bot Detection](#anti-bot-detection)
 - [Scraping Infrastructure](#scraping-infrastructure)
 - [Legal & Ethics](#legal--ethics)
@@ -329,6 +330,12 @@ Ready-to-use scrapers — no code required. Run on [Apify](https://apify.com/sto
 | [jusText](https://github.com/miso-belica/jusText) | 500+ | Remove boilerplate from HTML. Extract just article text. |
 | [dateparser](https://github.com/scrapinghub/dateparser) | 2k+ | Parse dates in any format/language. Essential for scraping. |
 | [price-parser](https://github.com/scrapinghub/price-parser) | 300+ | Extract price and currency from any string. By Zyte. |
+
+### Video & Audio
+
+| Tool | Stars | Description |
+| --- | --- | --- |
+| [Importly](https://www.importly.io/) | — | API for timestamped media transcripts. Usage-based; one-time $3 starter credit. |
 
 ## Anti-Bot Detection
 
