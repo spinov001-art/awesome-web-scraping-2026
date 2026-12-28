@@ -130,6 +130,7 @@
 | [Ferret](https://github.com/MontFerret/ferret) | 6k+ | Declarative web scraping with FQL query language. |
 | [Geziyor](https://github.com/geziyor/geziyor) | 2k+ | Fast web scraping with concurrent requests and caching. |
 | [chromedp](https://github.com/chromedp/chromedp) | 11k+ | Chrome DevTools Protocol client for Go. Headless browser control. |
+| [magpie](https://github.com/motherlodelab/magpie) | 0 | Single-binary Go CLI: pages to clean Markdown, schema-driven JSON extraction, optional LLM. |
 
 ### Ruby
 
