@@ -383,6 +383,7 @@ Before scraping, know the rules:
 - [Crawlee — Build Reliable Crawlers](https://crawlee.dev/)
 - [Real Python: Web Scraping with BeautifulSoup](https://realpython.com/beautiful-soup-web-scraper-python/)
 - [ScrapingBee: Web Scraping Guide](https://www.scrapingbee.com/blog/web-scraping-101-with-python/)
+- [Why Your nodriver Browser Profiles Break (and How to Fix Them)](https://versatilesparks.qzz.io/blog/why-browser-profiles-break/)
 
 > 📖 **Need a custom scraper or data pipeline?** [Email me](mailto:spinov001@gmail.com) — I build production-grade scrapers with anti-detection built in. Check my [ready-made scrapers on Apify](https://apify.com/knotless_cadence).
 - [GitHub Actions for Scheduled Scraping](https://docs.github.com/en/actions) — Run scrapers for free on a schedule
