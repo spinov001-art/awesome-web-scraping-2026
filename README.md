@@ -302,6 +302,7 @@ Ready-to-use scrapers — no code required. Run on [Apify](https://apify.com/sto
 | [Crunchbase API](https://data.crunchbase.com/) | Crunchbase | Startup data, funding, investors. Paid. |
 | [Hunter.io](https://hunter.io/) | Any domain | Find email addresses. 25 free/mo. |
 | [Apollo.io](https://www.apollo.io/) | Any company | Contact data, org charts. Free tier. |
+| [Leadsets](https://www.leadsets.ai/) | Companies, jobs, people | Company and contact data, public career pages. Free plan. |
 
 ## Government & Public Data
 
