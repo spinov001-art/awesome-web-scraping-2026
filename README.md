@@ -288,6 +288,7 @@ Ready-to-use scrapers — no code required. Run on [Apify](https://apify.com/sto
 | [Email Extractor](https://apify.com/knotless_cadence/email-extractor-pro) | HTML | Emails, phones, socials |
 | [Tech Stack Detector](https://apify.com/knotless_cadence/website-tech-stack-detector) | Headers+JS | 80+ technologies |
 | [Bluesky Scraper](https://apify.com/knotless_cadence/bluesky-scraper) | AT Protocol | Profiles and posts |
+| [Google Maps Scraper with Emails](https://apify.com/datarelay/google-maps-api) | Maps + websites | Places, phones, emails, socials |
 
 > 🔍 **[All 78 scrapers →](https://apify.com/store?q=knotless_cadence)**
 
