@@ -196,6 +196,7 @@
 | [Smartproxy](https://smartproxy.com/) | Trial | 65M+ residential proxies. |
 | [IPRoyal](https://iproyal.com/) | — | Budget residential proxies from $1.75/GB. |
 | [Proxy-Seller](https://proxy-seller.com/) | — | Datacenter & residential proxies in 220+ countries. IPv4/IPv6, SOCKS5. **Use code `SPINOV15` for 15% off.** |
+| [proxy-cost-calculator-guide](https://github.com/midobou88h-cmyk/proxy-cost-calculator-guide) | Free | Open-source calculator and guide for estimating proxy bandwidth costs. |
 
 ## CAPTCHA Solving
 
